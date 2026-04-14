@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>francineuda | Portfólio</title>
+    <style>
+        /* ==============================
+           1. ESTILO DO FUNDO E ANIMAÇÃO
+           ============================== */
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+
+        body {
+            background-color: #ffffff; /* Fundo principal branco (das fotos) */
+            color: #1a202c;
+            text-align: center;
+            overflow-x: hidden;
+            
+            /* A imagem binária transparente para o fundo */
+            background-image: url('https://www.transparenttextures.com/patterns/binary-code.png');
+            background-attachment: fixed;
+            
+            /* Ativa a animação: nome, tempo, constante, infinito */
+            animation: moverBinario 25s linear infinite !important;
+        }
+
+        /* Comando que faz os números subirem/descerem */
+        @keyframes moverBinario {
+            from { background-position: 0 0; }
+            to { background-position: 0 500px; }
+        }
+
+        /* ==============================
+           2. ESTILO DOS ELEMENTOS (MENU, CARTÕES)
+           ============================== */
+
+        /* MENU SUPERIOR (Sticky no topo) */
+        header {
+            background: rgba(255, 255, 255, 0.95); /* Branco com transparência suave */
+            padding: 15px 50px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px); /* Efeito de vidro desfocado */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo { font-weight: bold; color: #1a202c; font-size: 1.3rem; }
+        .logo span { color: #2563eb; } /* A parte azul do logo */
+        
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav a { text-decoration: none; color: #4a5568; font-weight: 500; }
+        nav a:hover { color: #2563eb; } /* Muda para azul ao passar o mouse */
+
+        /* CARTÃO PRINCIPAL (Efeito de Vidro Fosco) */
+        .hero {
+            padding: 80px 20px;
+            background: rgba(255, 255, 255, 0.8); /* Fundo branco 80% transparente */
+            backdrop-filter: blur(12px); /* Desfoca os números atrás */
+            border-radius: 24px;
+            max-width: 800px;
+            margin: 60px auto;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        h1 { font-size: 2.8rem; color: #1a202c; margin-bottom: 20px; }
+        .hero p { color: #4a5568; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+        /* BOTÕES AZUIS */
+        .btn-container { display: flex; justify-content: center; gap: 15px; }
+        
+        .btn-blue {
+            background-color: #2563eb;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-outline {
+            border: 1px solid #e2e8f0;
+            padding: 15px 30px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #2563eb;
+            background: white;
+            font-weight: 500;
+        }
+
+        .btn-blue:hover { background: #1d4ed8; transform: translateY(-3px); }
+
+        /* SEÇÃO DE HABILIDADES (Badges Brancas) */
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 60px auto;
+        }
+
+        .skill-badge {
+            background: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            border: 1px solid #2563eb; /* Borda azul */
+            font-weight: bold;
+            color: #1a202c;
+        }
+
+        /* SEÇÃO PROJETOS (Cards Individuais) */
+        .project-card {
+            background: rgba(255, 255, 255, 0.85); /* Fundo transparente */
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            text-align: left;
+            border: 1px solid #e2e8f0;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .project-card h3 { color: #1a202c; margin-bottom: 10px; }
+        .project-card p { color: #4a5568; margin-bottom: 15px; font-size: 0.95rem; }
+        .project-link { color: #2563eb; text-decoration: none; font-weight: bold; }
+
+        /* SEÇÃO CONTATO (Formulário Igual à Foto) */
+        .contact-form {
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #4a5568;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 25px;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            background: #f8fafc; /* Cor de fundo suave do input */
+            font-size: 1rem;
+        }
+
+        .contact-form textarea { resize: vertical; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><strong>Franci</strong><span>neuda</span></div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="hero">
+            <h1>Desenvolvedor Web em Formação</h1>
+            <p>Unindo análise corporativa com desenvolvimento full-stack para criar soluções eficientes.</p>
+            
+            <div class="btn-container">
+                <a href="#projetos" class="btn-blue">Ver Projetos</a>
+                <a href="https://github.com/FrancineudadeAraujoPaulo" target="_blank" class="btn-outline">Acessar GitHub</a>
+            </div>
+        </section>
+
+        <h2 style="margin: 60px 0 30px; color: #1a202c; font-size: 2rem;">Habilidades Técnicas</h2>
+        <div class="skills-container">
+            <span class="skill-badge">HTML5</span>
+            <span class="skill-badge">CSS3 / Responsivo</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">Git / GitHub</span>
+            <span class="skill-badge">Lógica de Programação</span>
+        </div>
+
+        <h2 id="projetos" style="margin: 60px 0 30px; color: #1a202c; font-size: 2rem;">Meus Projetos</h2>
+        
+        <div class="project-card">
+            <h3>Projeto 01 - Portfolio</h3>
+            <p>Uma loja virtual focada em interface limpa e organização visual, desenvolvida inteiramente com HTML e CSS.</p>
+            <a href="https://github.com/FrancineudadeAraujoPaulo" class="project-link">Ver no Github</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Projeto 02 Planner Baby </h3>
+            <p>Portfólio profissional para apresentação de projetos, desenhado com foco em design responsivo e UI/UX modernos.</p>
+            <a href="#" class="project-link">Aguardando o lançamento</a>
+        </div>
+
+        <h2 id="contato" style="margin: 60px 0 30px; color: #1a202c; font-size: 2rem;">Contato</h2>
+        <div class="project-card" style="background: rgba(255, 255, 255, 0.8);">
+            <form class="contact-form">
+                <label>Nome Completo:</label>
+                <input type="text" placeholder="Ex:Francineuda">
+
+                <label>E-mail Profissional:</label>
+                <input type="email" placeholder="seu.email@exemplo.com">
+
+                <label>Como posso ajudar?</label>
+                <textarea rows="6" placeholder="Escreva aqui a sua mensagem ou proposta..."></textarea>
+
+                <button type="submit" class="btn-blue" style="width: 100%; border: none; cursor: pointer; font-size: 1.1rem;">Enviar Mensagem</button>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

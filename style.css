@@ -1,0 +1,160 @@
+/* Reset inicial para limpar margens chatas do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ee70d3; /* Mantém o cinza claro que você já usa */
+    color: #1f3252;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+
+    /* Adiciona a estampa de números binários */
+    background-image: url('https://www.transparenttextures.com/patterns/binary-code.png');
+    background-attachment: fixed;
+    
+    /* Ativa a animação: nome (subirDescer), duração (20s) e repetição infinita */
+    animation: subirDescer 20s linear infinite;
+}
+
+body {
+    background-color: #fa85cd; 
+    color: #104cad;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+
+    /* Imagem binária */
+    background-image: url('https://www.transparenttextures.com/patterns/binary-code.png');
+    
+    /* Configuração da Animação */
+    animation: moverFundo 20s linear infinite !important;
+}
+
+/* O comando que cria o movimento */
+@keyframes moverFundo {
+    0% { background-position: 0 0; }
+    100% { background-position: 0 500px; }
+}
+    
+
+/* Menu que fica parado no topo */
+header {
+    background: rgb(250, 131, 230);
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Espaçamento das seções */
+section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Botões Azuis e Brancos */
+.btn-blue {
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+.btn-white {
+    background: rgb(245, 129, 226);
+    color: #2563eb;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid #2563eb;
+}
+
+/* Habilidades (As "bolinhas" arredondadas) */
+.habilidades-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.skill-badge {
+    border: 2px solid #2563eb;
+    border-radius: 50px;
+    padding: 8px 20px;
+    background: white;
+    font-weight: bold;
+}
+
+/* Cartões de Projeto e Contato (Com a sombra que você gostou) */
+.project-card, .contato-card {
+    background: white;
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* Sombra suave */
+    text-align: left;
+}
+
+/* Estilo do Formulário */
+form { display: flex; flex-direction: column; }
+label { margin-top: 15px; font-weight: bold; }
+input, textarea {
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+.btn-enviar {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.hero {
+    padding: 100px 20px;
+    background: rgba(255, 255, 255, 0.8); /* Branco com 80% de opacidade */
+    backdrop-filter: blur(10px); /* Cria o efeito de desfoque no fundo */
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 40px auto;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+}
